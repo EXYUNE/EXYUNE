@@ -49,4 +49,4 @@ I enjoy building end-to-end AI systems for industrial defect detection, video an
 
 ## Connect
 - **LinkedIn:** [linkedin.com/in/yashas-nataraja](https://linkedin.com/in/yashas-nataraja)
-- **Email:** yashasnblr@gmail.com *(remove if you prefer not to list publicly)*
+- **Email:** yashasnblr@gmail.com 
