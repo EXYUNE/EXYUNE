@@ -27,7 +27,7 @@ I build collaborative AI systems spanning industrial defect detection, video ana
 - **Repository:** [football-analysis](https://github.com/EXYUNE/football-analysis) *(forked from [Pranav-Nayak-123/football-analysis](https://github.com/Pranav-Nayak-123/football-analysis))*
 - Collaborative team project building a computer vision football analytics pipeline with player, referee, and ball tracking, automatic team classification, ball possession analytics, mini-map overlays, formations, and heatmaps.
 
-### 3. AURA-V — Multi-Agent Visual Incident Reasoning *(CS3235)*
+### 3. AURA-V — Multi-Agent Visual Incident Reasoning *(2026)*
 `LLMs` `Computer Vision` `MCP` `A2A` `Multi-Agent Systems`
 - Collaborative academic project with [@Harsha241005](https://github.com/Harsha241005) exploring an MCP and A2A-based multi-agent architecture for visual incident reasoning and response. *(Repository is currently private.)*
 
